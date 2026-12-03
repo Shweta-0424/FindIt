@@ -1,0 +1,29 @@
+# Maven / Java build artifacts
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.ear
+*.class
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Frontend
+client/node_modules/
+client/dist/
+
+# OS
+.DS_Store
+Thumbs.db
